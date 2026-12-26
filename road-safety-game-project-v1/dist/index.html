@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Defensive driving training</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="view"></div>
+<div id="glare"></div><div id="wet"></div>
+<div id="hud" hidden>
+  <section id="task"><div class="row"><span id="taskNo"></span><span id="pips"></span></div><h2 id="taskName"></h2><p id="taskSay" role="status"></p></section>
+  <div id="nav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4 6 12l8 8v-5h6V9h-6z"/></svg><div><b id="navText"></b><span id="navDist"></span></div></div>
+  <div id="mirror" hidden><span id="mirrorName"></span></div>
+  <div id="checks" role="status"></div>
+  <div id="feed" role="alert"></div>
+  <div id="btns"><button id="bPause">Pause (P)</button></div>
+  <canvas id="map" width="336" height="336" aria-label="Map"></canvas>
+  <div id="gap" hidden><span>Gap ahead</span><b id="gapS"></b></div>
+  <div id="dash">
+    <div id="limit" aria-label="Speed limit">50</div>
+    <div id="speed">
+      <div class="lamps"><i id="lL" class="arrow l" title="Left indicator"></i><i id="lBelt" title="Seat belt or helmet"></i><i id="lEng" title="Engine"></i><i id="lLow" title="Low beam"></i><i id="lHigh" title="High beam"></i><i id="lWip" title="Wipers"></i><i id="lR" class="arrow r" title="Right indicator"></i></div>
+      <b id="kmh">0</b><small>km/h</small><span id="gear"></span>
+    </div>
+  </div>
+  <div id="replayTag" hidden>Replay <button id="bSkip">Skip</button></div>
+</div>
+<main id="screen"></main>
+<script src="game.js"></script>
+</body>
+</html>

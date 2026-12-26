@@ -1,0 +1,23 @@
+{
+  "_note": "Starting values from the storyboard, section 5. Calibrate by playtesting and have a road-safety expert review them before release.",
+  "passMark": 70,
+  "weights": { "behaviour": 40, "hazard": 25, "rules": 20, "control": 15 },
+  "categoryNames": { "behaviour": "Safe driving behaviour", "hazard": "Hazard recognition", "rules": "Traffic rule compliance", "control": "Vehicle control" },
+  "penalties": {
+    "collision":    { "points": 30, "critical": true,  "skill": "Emergency response" },
+    "redLight":     { "points": 25, "critical": true,  "skill": "Traffic signals" },
+    "overtake":     { "points": 20, "critical": true,  "skill": "Overtaking" },
+    "indicator":    { "points": 10, "critical": false, "skill": "Indicators" },
+    "tailgating":   { "points": 15, "critical": false, "skill": "Following distance" },
+    "giveWay":      { "points": 15, "critical": false, "skill": "Pedestrian safety" },
+    "laneChange":   { "points": 15, "critical": false, "skill": "Lane discipline" },
+    "speed":        { "points": 15, "critical": false, "skill": "Speed management" },
+    "observation":  { "points": 5,  "critical": false, "skill": "Mirrors" },
+    "nearMiss":     { "points": 10, "critical": false, "skill": "Defensive driving" },
+    "wrongSide":    { "points": 15, "critical": false, "skill": "Lane discipline" },
+    "footpath":     { "points": 15, "critical": false, "skill": "Lane discipline" },
+    "lights":       { "points": 10, "critical": false, "skill": "Dipper / headlights" }
+  },
+  "timeGapSeconds": { "dryTarget": 2, "wetTarget": 3, "dryUnsafe": 1.0, "wetUnsafe": 1.5 },
+  "speedToleranceKmh": 5
+}

@@ -1,0 +1,8 @@
+{
+  "gameName": "Safe Miles",
+  "tagline": "Defensive driving training for two-wheelers and cars",
+  "organisation": "",
+  "logo": "logo.svg",
+  "colours": { "primary": "#ffc814", "action": "#c8231a", "panel": "#0b5c3d", "ink": "#1d1a16", "paper": "#fff8e8" },
+  "privacyNote": "Results are saved only on this computer."
+}

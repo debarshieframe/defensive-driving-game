@@ -1,0 +1,24 @@
+{
+  "name": "road-safety-game",
+  "version": "0.1.0",
+  "description": "Scenario-based defensive driving training game for two-wheelers and LMVs",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node tests/run-levels.mjs",
+    "desktop": "node scripts/build.mjs && electron .",
+    "package:win": "node scripts/build.mjs && electron-builder --win portable"
+  },
+  "dependencies": { "cannon-es": "0.20.0", "three": "0.160.0" },
+  "devDependencies": { "electron": "33.2.1", "electron-builder": "25.1.8", "esbuild": "0.24.0", "playwright": "1.49.0" },
+  "build": {
+    "appId": "training.roadsafety.game",
+    "productName": "Road Safety Game",
+    "files": ["dist/**", "electron/**"],
+    "directories": { "output": "release" },
+    "win": { "target": "portable", "signAndEditExecutable": false }
+  }
+}
